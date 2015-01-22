@@ -74,4 +74,4 @@ It is place where logs and cache will be stored. Can be shared across multiple E
 If true, all fits created within current python interpreter will be attached to this Eos instance by default; otherwise, you will have to pass Eos instance each time you instantiate a fit.
 
 ## Advanced options
-You can override default logger and cache handler if needed. Refer to [https://github.com/DarkFenX/Eos/blob/master/eos.py] (eos.py) for more info.
+You can override default logger and cache handler if needed. Refer to [eos.py] (https://github.com/DarkFenX/Eos/blob/master/eos.py) for more info.
