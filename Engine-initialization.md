@@ -16,6 +16,7 @@ Data-wise, Eos needs access to following tables and fields:
 
 * invtypes
     * typeID
+    * groupID
     * radius
     * mass
     * volume
