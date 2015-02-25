@@ -69,7 +69,7 @@ Eos needs access to following data in format of [{field name: field value}, ...]
     * field_value
 
 ## Cache handler
-It's purpose is provide fast and efficient way to the data Eos needs for calculations. It should take data object in following format ({entity name: set({field name: field value}, ...)}:
+Its purpose is provide fast and efficient way to the data Eos needs for calculations. It should take datain following format ({entity name: set({field name: field value}, ...)}:
 
 * types
     * type_id (integer)
@@ -112,16 +112,16 @@ When requested, it should return various objects needed for Eos when it uses han
 
 Built-in cache handlers:
 
-* [JsonCacheHandler] (https://github.com/DarkFenX/Eos/blob/master/data/cache_handler/json_cache_handler.py) - fairly fast handler with medium-to-large memory footprint
+* [JsonCacheHandler] (https://github.com/DarkFenX/Eos/blob/master/data/cache_handler/json_cache_handler.py) - fairly fast handler with medium-to-large memory footprint.
 
-Interface is defined in [BaseCacheHandler] (https://github.com/DarkFenX/Eos/blob/master/data/cache_handler/abc.py)
+Interface is defined in [BaseCacheHandler] (https://github.com/DarkFenX/Eos/blob/master/data/cache_handler/abc.py).
 
 ## Logger
 As simple as it sounds, provides logging facilities. Following loggers are built-in:
 
-* [TextLogger] (https://github.com/DarkFenX/Eos/blob/master/util/logger/text_logger.py) - write logs into plain text file
+* [TextLogger] (https://github.com/DarkFenX/Eos/blob/master/util/logger/text_logger.py) - write logs into plain text file.
 
-Interface is defined in [BaseLogger] (https://github.com/DarkFenX/Eos/blob/master/util/logger/abc.py)
+Interface is defined in [BaseLogger] (https://github.com/DarkFenX/Eos/blob/master/util/logger/abc.py).
 
 ## Default instance flag
 If true, all fits created within current python interpreter will be attached to this Eos instance by default; otherwise, you will have to pass Eos instance each time you instantiate a fit.
