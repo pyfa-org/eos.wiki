@@ -23,6 +23,7 @@ Data-wise, Eos needs access to following tables and fields:
     * capacity
 * invgroups
     * groupID
+    * groupName
     * categoryID
 * dgmattribs
     * attributeID
