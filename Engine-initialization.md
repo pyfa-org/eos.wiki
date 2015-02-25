@@ -1,4 +1,10 @@
-You need three things to initialize engine: data handler, cache handler, logger + optional flag which controls if this instance of engine will be marked as default or not.
+You need three things to initialize the engine: 
+
+1. data handler
+2. cache handler
+3. logger 
+
++ optional flag which controls if this instance of engine will be marked as default or not.
 
 ```
 logger = TextLogger('eos_tq', 'data_folder/logs/eos.log')
@@ -69,7 +75,7 @@ Eos needs access to following data in format of [{field name: field value}, ...]
     * field_value
 
 ## Cache handler
-Its purpose is provide fast and efficient way to the data Eos needs for calculations. It should take datain following format ({entity name: set({field name: field value}, ...)}:
+Its purpose is provide fast and efficient way to the data Eos needs for calculations. It should take data in the following format ({entity name: set({field name: field value}, ...)}:
 
 * types
     * type_id (integer)
