@@ -4,7 +4,7 @@ You need three things to initialize the engine:
 2. cache handler
 3. logger 
 
-+ optional flag which controls if this instance of engine will be marked as default or not.
+and optional flag which controls if this instance of engine will be marked as default or not.
 
 ```
 logger = TextLogger('eos_tq', 'data_folder/logs/eos.log')
