@@ -1,4 +1,4 @@
-Eos uses built-in python facilities for logging. It means, that by default:
+Eos uses built-in python facilities for logging. It means that by default:
 
 * For output, stderr will be used
 * Only warnings, errors and more severe messages will be printed
