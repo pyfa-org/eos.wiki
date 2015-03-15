@@ -1,16 +1,14 @@
-You need three things to initialize the engine: 
+You need two things to initialize the data source for use in calculation engine: 
 
 1. data handler
 2. cache handler
-3. logger 
 
 and optional flag which controls if this instance of engine will be marked as default or not.
 
 ```
-logger = TextLogger('eos_tq', 'data_folder/logs/eos.log')
 data_handler = JsonDataHandler('data_folder/phobos/')
-cache_handler = JsonCacheHandler('data_folder/cache/eos.json.bz2', logger)
-engine = Eos(data_handler, cache_handler, logger, make_default=True)
+cache_handler = JsonCacheHandler('data_folder/cache/eos.json.bz2')
+SourceManager.add('some_alias', data_handler, cache_handler, make_default=True)
 ```
 
 ## Data handler
@@ -20,7 +18,7 @@ It will provide access to the data Eos needs. Built-in data handlers:
 
 Of course, you can write your own handler as needed. Interface is defined in [abstract base class](https://github.com/DarkFenX/Eos/blob/master/data/data_handler/abc.py).
 
-Eos needs access to following data in format of [{field name: field value}, ...] for each table:
+Eos data handler needs access to following data in format of [{field name: field value}, ...] for each table:
 
 * invtypes
     * typeID
@@ -75,7 +73,7 @@ Eos needs access to following data in format of [{field name: field value}, ...]
     * field_value
 
 ## Cache handler
-Its purpose is provide fast and efficient way to the data Eos needs for calculations. It should take data in the following format ({entity name: set({field name: field value}, ...)}:
+Its purpose is to provide fast and efficient way to the data Eos needs for calculations. It should take data in the following format ({entity name: set({field name: field value}, ...)}:
 
 * types
     * type_id (integer)
@@ -122,12 +120,5 @@ Built-in cache handlers:
 
 Interface is defined in [BaseCacheHandler] (https://github.com/DarkFenX/Eos/blob/master/data/cache_handler/abc.py).
 
-## Logger
-As simple as it sounds, provides logging facilities. Following loggers are built-in:
-
-* [TextLogger] (https://github.com/DarkFenX/Eos/blob/master/util/logger/text_logger.py) - write logs into plain text file.
-
-Interface is defined in [BaseLogger] (https://github.com/DarkFenX/Eos/blob/master/util/logger/abc.py).
-
 ## Default instance flag
-If true, all fits created within current python interpreter will be attached to this Eos instance by default; otherwise, you will have to pass Eos instance each time you instantiate a fit.
+If true, all fits created within current python interpreter will use this source assigned; otherwise, you will have to pass valid Source instance or its alias each time you instantiate a fit.
