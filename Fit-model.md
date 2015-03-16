@@ -1,6 +1,6 @@
 Two core objects you will be dealing with the most often are Fits and Holders.
 ### Holder
-Initialy this object was called MutableAttributeHolder, now reduced to just Holder. This class makes use of multiple Eos facilities to calculate modified item attributes, update them when necessary and expose to user. You will not be using this class directly - instead, all specific classes like Drone or Skill will be using it as parent. All these specific end-user objects may be referred to as "holders" throughout the doc pages and code.
+Initially this object was called MutableAttributeHolder, now reduced to just Holder. This class makes use of multiple Eos facilities to calculate modified item attributes, update them when necessary and expose to user. You will not be using this class directly - instead, all specific classes like Drone or Skill will be using it as parent. All these specific end-user objects may be referred to as "holders" throughout the doc pages and code.
 
 Following holders are available:
 * Booster
