@@ -18,6 +18,8 @@ Following holders are available:
 * `Stance`
 * `Subsystem`
 
+More info on specific holder types can be found on [[this page|Holder types]].
+
 ### Fit
 `Fit` serves as container for all holders, exposes several high-level methods to the users (e.g. fit validation and stats). Eos' fit model is, most likely, slightly different from what you expect: almost all holders are stored directly on the fit (with the only exception of charges which are stored on modules). It means, that when you change ship on fit - only ship will be changed, everything else (including modules, rigs, subsystems) will be kept on fit. Overall fit structure looks like this:
 
@@ -35,7 +37,7 @@ Following holders are available:
 * `.drones` (set)
 * `.effect_beacon` (direct)
 
-Type of container is specified in parenthesis. You can find more info about them [[here |Holder containers]].
+Type of container is specified in parenthesis. You can find more info about them [[here|Holder containers]].
 
 The `Character` object is assigned to any fit by default and you should never change it (unless you're 100% sure that you need to do it) - because all character types in EVE have the same set of attributes and effects, at least out of those which matter for ship fitting.
 
