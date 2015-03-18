@@ -67,7 +67,6 @@ You can do it three ways during `Fit` instantiation:
 * Using source alias
 ```
 >>> SourceManager.add('tiamat', data_handler, cache_handler)
->>> fit = Fit()
 >>> fit = Fit(source='tiamat')
 >>> fit.ship = Ship(32311)
 >>> fit.stats.agility_factor
