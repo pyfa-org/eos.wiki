@@ -34,3 +34,14 @@ Fit serves as container for all holders, exposes several high-level methods to t
 * .rigs (set)
 * .drones (set)
 * .effect_beacon (direct)
+
+#### Source
+One important thing to remember is that holders are 'hollow' by their nature - they carry just typeIDs of items they represent, and some holder-specific info: states for modules, levels for skills, etc. Fit and holders cannot provide any actual functionality (like calculating attributes of any item or exposing ship stats) without knowing some data about actual EVE objects like base item attributes: if you attempt to access that functionality, it will either fail with NoSourceError or will return None.
+
+To fix it, add at least one source to SourceManager and assign source to fit. It will fill fit's holders with necessary data and enable all of available Eos features for said fit.
+
+You can do it three ways:
+
+Assigning source instance
+Assigning source alias
+Implicitly assigning default source
