@@ -18,3 +18,5 @@ No special properties.
 ## Skill
 #### .level
 Access/set skill level.
+## Stance
+Also known as tech3 destroyer tactical mode. No special properties.
