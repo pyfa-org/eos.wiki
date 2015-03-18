@@ -35,6 +35,8 @@ Following holders are available:
 * `.drones` (set)
 * `.effect_beacon` (direct)
 
+The `Character` object is assigned to any fit by default and you should never change it (unless you're 100% sure that you need it) - because all character types in EVE have the same set of attributes and effects (at least out of those which matter for ship fitting).
+
 #### Source concept
 One important thing to remember is that holders are 'hollow' by their nature - they carry just typeIDs of items they represent, and some holder-specific info: states for modules, levels for skills, etc. Fit and holders cannot provide any actual functionality (like calculating attributes of any item or exposing ship stats) without knowing some data about actual EVE objects like base item attributes: if you attempt to access that functionality, it will either fail with NoSourceError or will return None.
 
