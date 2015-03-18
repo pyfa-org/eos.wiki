@@ -23,7 +23,12 @@ Free up one slot - find holder and replace it with None. Value can be holder or 
 Clear all contents of the list.
 #### .holders()
 Provides a view over all holders from the list (no None values).
-#### Other methods
-Besides listed methods, list exposes rather conventional list-like methods - `.index(value)`, `__getitem__(index)`, `__iter__()`, `__len__()`, `__contains__(value)`.
+#### Misc methods
+Besides listed methods, list exposes rather conventional list-like methods:
+* `.index(value)`
+* `__getitem__(index)`
+* `__iter__()`
+* `__len__()`
+* `__contains__(value)`.
 ## Set
 ## Restricted set
