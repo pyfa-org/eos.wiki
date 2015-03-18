@@ -20,3 +20,5 @@ No special properties.
 Access/set skill level.
 ## Stance
 Also known as tech3 destroyer tactical mode. No special properties.
+## Subsystem
+Tech 3 cruiser subsystem. No special properties.
