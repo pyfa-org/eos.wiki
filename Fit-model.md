@@ -51,7 +51,7 @@ None
 
 To fix it, add at least one source to `SourceManager` and assign source to fit. It will fill fit's holders with necessary data and enable all of available Eos features for said fit.
 
-You can do it three ways for `Fit` instantiation:
+You can do it three ways during `Fit` instantiation:
 
 * Using source instance
 ```
