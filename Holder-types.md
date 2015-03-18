@@ -11,9 +11,7 @@ Refers module into which charge is loaded.
 Used for various system-wide effects, like wormhole or incursion Sansha anomalies. No special properties.
 ## Implant
 No special properties.
-## ModuleHigh
-## ModuleMed
-## ModuleLow
+## ModuleHigh, ModuleMed, ModuleLow
 ## Rig
 No special properties.
 ## Ship
