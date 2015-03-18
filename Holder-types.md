@@ -1,0 +1,12 @@
+## Booster
+## Character
+## Charge
+## Drone
+## EffectBeacon
+## Implant
+## ModuleHigh
+## ModuleMed
+## ModuleLow
+## Rig
+## Ship
+## Skill
