@@ -48,7 +48,7 @@ Access amount of raw hitpoints ship has. Following data is available: `.hp.[hull
 #### `.get_ehp(damage_profile)`
 Get effective hitpoints versus passed damage profile (DamageTypes object). At least one of values in damage_profile should be more than 0, otherwise ValueError will be raised. Following data is available: `.get_ehp(damage_profile).[hull/armor/shield/total]`.
 #### `.worst_case_ehp`
-Return EVE-style effective hitpoints - for each given layer take worst resistance and calculate EHP against it. Following data is available: `. worst_case_ehp.[hull/armor/shield/total]`.
+Return EVE-style effective hitpoints - for each given layer take worst resistance and calculate EHP against it. Following data is available: `.worst_case_ehp.[hull/armor/shield/total]`.
 ## Skill
 #### `.level`
 Access/set skill level.
