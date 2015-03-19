@@ -10,21 +10,21 @@ Charges on modules also use direct container and work exactly the same way.
 
 ## List
 Ordered collection of holders. Values assigned to some indices may be None, representing, for example, empty slots (which are not occupied by any module). Trailing Nones are always stripped.
-#### .insert(index, value)
+#### `.insert(index, value)`
 Insert value to specified index. Value can be holder or None (to insert empty slots between holders). If index is out of range of the list, fill list with Nones up to specified index and insert value there.
-#### .append(holder)
+#### `.append(holder)`
 Append holder to the end of the list.
-#### .place(index, holder)
+#### `.place(index, holder)`
 Put holder to specified index, not changing list outside of this position. If placed outside of list range, fill it with Nones up to specified index and place item in there. Attempt to place holder to index which is already occupied by another holder will raise SlotTakenError.
-#### .equip(holder)
+#### `.equip(holder)`
 Put holder to first free slot of list - as in, replace first seen None with it, or, if there're no Nones, append it to the end of the list.
-#### .remove(value)
+#### `.remove(value)`
 Remove one value from list. Value can be holder, None or index.
-#### .free(value)
+#### `.free(value)`
 Free up one slot - find holder and replace it with None. Value can be holder or index.
-#### .clear()
+#### `.clear()`
 Clear all contents of the collection.
-#### .holders()
+#### `.holders()`
 Provides a view over all holders from the list (no None values).
 #### Misc methods
 Besides listed methods, list exposes rather standard list methods:
@@ -36,11 +36,11 @@ Besides listed methods, list exposes rather standard list methods:
 
 ## Set
 Unordered collection of holders.
-#### .add(holder)
+#### `.add(holder)`
 Add holder to the set.
-#### .remove(holder)
+#### `.remove(holder)`
 Remove holder from the set.
-#### .clear()
+#### `.clear()`
 Clear all contents of the collection.
 #### Misc methods
 Standard set methods:
