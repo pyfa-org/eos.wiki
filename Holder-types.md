@@ -12,6 +12,32 @@ Used for various system-wide effects, like wormhole or incursion Sansha anomalie
 ## Implant
 No special properties.
 ## ModuleHigh, ModuleMed, ModuleLow
+#### .__init__(type_id, state=State.offline, charge=None)
+Module, just as other holders, needs type_id argument; besides it, there're 2 additional arguments for instantiation. State take any value from State enum and switches holder into passed state. Charge takes None or Charge holder and 'loads' it into module.
+#### .state
+Get/set state of module, When setting, accepts any value of State enum.
+#### .charge
+Get/set charge. When setting, accepts Charge object or None.
+#### .charge_quantity
+Return max amount of charges loadable into module. Returns None if no charge loaded, or some of needed attributes are not accessible.
+#### .fully_charged_cycles
+Return amount of cycles module can do with charge loaded into it. This doesn't always coincide with amount of loaded charges (e.g. for tech2 laser crystals, paste in ancillary armor repairers). Returns None if no charge needed for cycling or amount of cycles is infinite.
+#### .reload_time
+Return time it takes to reload module in seconds.
+#### .get_nominal_volley(target_resistances=None)
+Get module's volley damage. Raw numbers are returned if target_resistances argument is None, otherwise, if target_resistances are specified as DamageTypes object, effective volley damage vs passed resistances is calculated. Following data is available: `.get_nominal_volley(target_resistances=None).[em/thermal/kinetic/explosive/total]`.
+#### .get_nominal_dps(target_resistances=None, reload=False)
+Almost the same as `.get_nominal_volley()`, but here we calculate damage done per second. There's additional argument which controls if we take reload into consideration or not.
+#### .tracking_speed
+Get tracking speed of module. Return None if no tracking speed attribute specified.
+#### .optimal_range
+Get optimal range of module. Return None if no optimal range attribute specified.
+#### .falloff_range
+Get falloff range of module. Return None if no falloff range attribute specified.
+#### .cycle_time
+Get cycle time of module in seconds. Return None if no cycle time attribute specified.
+#### .reactivation_delay
+Get reactivation delay of module in seconds. Return None if no reactivation delay attribute specified.
 ## Rig
 No special properties.
 ## Ship
