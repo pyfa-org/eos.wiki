@@ -7,6 +7,24 @@ No special properties.
 ##### `.container`
 Refers module into which charge is loaded.
 ## Drone
+#### `.__init__(type_id, state=State.offline)`
+Drones have mutable state, and you can change it on Drone instantiation.
+#### `.state`
+Get/set state of module, When setting, accepts any value of State enum. For drones, `State.offline` means it's in dronebay, `State.online` - in space, `State.active` - engaging target.
+#### HP attributes
+They have the same meaning as on ship. Refer to description of following attributes:
+* `.resistances`
+* `.hp`
+* `.get_ehp(damage_profile)`
+* `.worst_case_ehp`
+
+#### Special attributes
+Shortcuts to some item attributes provided as holder attributes, same as on Modules. Following attributes are available:
+* `.tracking_speed`
+* `.optimal_range`
+* `.falloff_range`
+* `.cycle_time`
+
 ## EffectBeacon
 Used for various system-wide effects, like wormhole or incursion Sansha anomalies. No special properties.
 ## Implant
